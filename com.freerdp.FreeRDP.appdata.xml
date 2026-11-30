@@ -47,6 +47,9 @@
   </provides>
 
   <releases>
+    <release version="3.34.0" date="2026-11-30">
+      <url>https://github.com/FreeRDP/FreeRDP/releases/tag/3.34.0</url>
+    </release>
     <release version="3.33.1" date="2026-11-10">
       <description></description>
     </release>
