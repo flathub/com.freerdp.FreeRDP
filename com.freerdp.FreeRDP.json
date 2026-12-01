@@ -90,8 +90,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://pub.freerdp.com/releases/freerdp-3.34.0.tar.xz",
-          "sha256": "d3a7eb30957c18b0a1d8cb9c5abe369a67e9a5646c1347cf37314c1a91431ae9",
+          "url": "https://pub.freerdp.com/releases/freerdp-3.34.1.tar.xz",
+          "sha256": "147b51777d32ba3ca6ced850b859b15db5582af97cd25b54d638d03216dc5216",
           "x-checker-data": {
             "type": "anitya",
             "project-id": 10442,
