@@ -11,8 +11,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://github.com/LudovicRousseau/PCSC/archive/refs/tags/2.5.5.tar.gz",
-            "sha256": "c204c6e15ec4fbf2b65068cc854956d2a40d6f0ee1fda45ed2576d3020304945",
+            "url": "https://github.com/LudovicRousseau/PCSC/archive/refs/tags/2.5.6.tar.gz",
+            "sha256": "ccbe68fc345f1cc5d2565d1db9e85f1901e31f05885320c14db8bb54d254e0dc",
             "x-checker-data": {
                 "type": "anitya",
                 "project-id": 2611,
